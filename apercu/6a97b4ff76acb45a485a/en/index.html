@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TikTok aspect ratio: 9:16 at 1080 x 1920, plus the safe zone</title>
+<meta name="description" content="TikTok aspect ratio in 2026: 9:16 at 1080 x 1920 px. Only about 40% of the screen is free of UI. Here are the measured margins and viral framing data.">
+<meta name="robots" content="noindex">
+
+
+<meta name="theme-color" content="#0e314c">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Prooven">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="TikTok aspect ratio: 9:16 at 1080 x 1920, plus the safe zone">
+<meta property="og:description" content="TikTok aspect ratio in 2026: 9:16 at 1080 x 1920 px. Only about 40% of the screen is free of UI. Here are the measured margins and viral framing data.">
+
+<meta property="og:image" content="https://getprooven.com/assets/og-en.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:400 900;font-display:swap;src:url(/assets/fonts/dmsans-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:400 900;font-display:swap;src:url(/assets/fonts/dmsans-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--petrol:#0e314c;--petrol-dark:#0a2337;--petrol-light:#16496e;--orange:#fe8204;--orange-dark:#d96a00;--orange-soft:#fff1e2;--orange-text:#b8590a;--ivory:#fbf7f0;--card:#fff;--ink:#142430;--muted:#5b6b77;--border:#e7dfd2}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--ivory);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.55}
+a{color:var(--orange-text)}
+.top{background:var(--petrol);color:#fff}
+.top .in{max-width:1020px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:19px}
+.logo img{width:34px;height:34px;border-radius:9px}
+.nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14.5px}
+@media (max-width:520px){.nav{gap:6px 14px;font-size:14px}}
+.nav a{color:rgba(255,255,255,.82);text-decoration:none;font-weight:600}
+.nav a:hover,.nav a[aria-current]{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.hero{background:radial-gradient(120% 140% at 50% -20%,var(--petrol-light) 0%,var(--petrol) 55%,var(--petrol-dark) 100%);color:#fff;text-align:center;padding:56px 24px 170px;overflow:hidden}
+.owl{width:128px;height:128px;border-radius:30px;box-shadow:0 18px 50px rgba(0,0,0,.4);margin-bottom:34px;animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media (prefers-reduced-motion:reduce){.owl{animation:none}}
+.badge{display:inline-block;background:rgba(254,130,4,.16);border:1px solid rgba(254,130,4,.45);color:#ffb568;font-size:13.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:8px 18px;border-radius:999px;margin-bottom:24px}
+h1{font-size:clamp(36px,6.5vw,60px);font-weight:900;letter-spacing:-.025em;line-height:1.05;max-width:780px;margin:0 auto 20px;text-wrap:balance}
+h1 em{font-style:normal;color:var(--orange)}
+.hero p.sub{font-size:clamp(16px,2.2vw,19px);color:rgba(255,255,255,.8);max-width:580px;margin:0 auto 36px}
+.cta{display:inline-block;background:var(--orange);color:#fff;font-size:17px;font-weight:800;text-decoration:none;padding:17px 36px;border-radius:999px;box-shadow:0 10px 30px rgba(254,130,4,.4);transition:transform .15s,background .15s}
+.cta:hover{background:var(--orange-dark);transform:translateY(-2px)}
+.cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.cta-note{margin-top:14px;font-size:13.5px;color:rgba(255,255,255,.6)}
+.cards{max-width:1020px;margin:-110px auto 0;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px;position:relative;z-index:2}
+.card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:30px 28px;box-shadow:0 14px 40px rgba(14,49,76,.12)}
+.pict{width:52px;height:52px;border-radius:14px;background:var(--orange-soft);display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:18px}
+.card h3{font-size:19px;font-weight:800;margin-bottom:8px;letter-spacing:-.01em}
+.card p{font-size:15px;color:var(--muted)}
+.how{max-width:680px;margin:80px auto 0;padding:0 24px;text-align:center}
+.how h2,.bottom h2{font-size:clamp(26px,4vw,34px);font-weight:900;letter-spacing:-.02em;margin-bottom:32px;text-wrap:balance}
+.steps{text-align:left}
+.step{display:flex;gap:18px;align-items:flex-start;padding:18px 0}
+.step+.step{border-top:1px solid var(--border)}
+.num{flex:0 0 34px;height:34px;border-radius:50%;background:var(--petrol);color:#fff;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.step b{display:block;font-size:16.5px;margin-bottom:3px}
+.step span{font-size:14.5px;color:var(--muted)}
+.trust{max-width:680px;margin:72px auto 0;padding:0 24px;display:flex;gap:18px;align-items:center}
+.trust img{width:72px;height:72px;border-radius:50%;flex:none}
+.trust p{font-size:15px;color:var(--muted)}
+.trust b{color:var(--ink)}
+.bottom{text-align:center;margin:72px auto 0;padding:0 24px}
+.bottom img{width:64px;height:64px;border-radius:16px;margin-bottom:18px}
+.page{max-width:760px;margin:0 auto;padding:48px 24px 0}
+.page h1{font-size:clamp(30px,5vw,42px);text-align:left;margin:0 0 10px;color:var(--ink)}
+.page .lede{font-size:18px;color:var(--muted);margin-bottom:28px}
+.page h2{font-size:22px;font-weight:800;letter-spacing:-.01em;margin:34px 0 10px;text-wrap:balance}
+.page p,.page li{font-size:16px;margin-bottom:12px}
+.page ul{padding-left:22px}
+.page .meta{font-size:13.5px;color:var(--muted);margin-bottom:24px}
+.author{display:flex;gap:22px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:22px;margin:8px 0 26px}
+.author img{width:120px;height:120px;border-radius:50%;flex:none}
+.author b{display:block;font-size:20px}
+.author span{color:var(--muted)}
+@media (max-width:520px){.author{flex-direction:column;text-align:center}.trust{flex-direction:column;text-align:center}}
+.box{background:var(--orange-soft);border-radius:16px;padding:18px 20px;margin:20px 0}
+footer{margin-top:90px;background:var(--petrol-dark);color:rgba(255,255,255,.65);padding:36px 24px 42px;font-size:13.5px;line-height:1.8}
+footer .in{max-width:1020px;margin:0 auto;display:grid;gap:10px;text-align:center}
+footer .fb{color:#fff;font-weight:800;font-size:15px}
+footer a{color:#ffb568;text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer .links{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+/* liste d'attente */
+.wl{max-width:520px;margin:0 auto;text-align:left}
+.wl-row{display:flex;gap:10px;flex-wrap:wrap}
+.wl input[type=email],.wl input[type=text]{flex:1 1 200px;min-width:0;font:inherit;font-size:16px;padding:15px 18px;border-radius:999px;border:1.5px solid var(--border);background:#fff;color:var(--ink)}
+.wl input:focus-visible{outline:3px solid var(--orange);outline-offset:1px;border-color:var(--orange)}
+.wl button{display:block;width:100%;margin-top:14px;font:inherit;font-size:16.5px;font-weight:800;color:#fff;background:var(--orange);border:0;border-radius:999px;padding:15px 28px;cursor:pointer;box-shadow:0 10px 30px rgba(254,130,4,.35);transition:transform .15s,background .15s}
+.wl button:hover{background:var(--orange-dark);transform:translateY(-2px)}
+.wl button:disabled{opacity:.7;cursor:wait;transform:none}
+.wl .ok{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-size:13.5px;line-height:1.45;color:var(--muted);cursor:pointer}
+.wl .ok input{margin-top:2px;width:18px;height:18px;flex:none;accent-color:var(--orange)}
+.wl-msg{margin-top:12px;font-weight:700;font-size:15px}
+.wl-msg:empty{display:none}
+.wl-msg.is-ok{color:#1f7a4a}.wl-msg.is-err{color:#b3261e}
+.wl.done .wl-row,.wl.done .ok,.wl.done button{display:none}
+.wl.done .wl-msg{font-size:17px;padding:14px 18px;border-radius:14px;background:#e7f6ee}
+.dark .wl .ok{color:rgba(255,255,255,.72)}
+.dark .wl .ok a{color:#ffb568}
+.dark .wl input[type=email],.dark .wl input[type=text]{border-color:transparent}
+.dark .wl-msg.is-ok{color:#8ff0bc}.dark .wl-msg.is-err{color:#ffb4ab}
+.dark .wl.done .wl-msg{background:rgba(255,255,255,.1)}
+.tool{max-width:680px;margin:72px auto 0;padding:0 24px;display:grid;gap:14px}
+.tool a{display:flex;gap:18px;align-items:center;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--border);border-radius:20px;padding:22px 24px;box-shadow:0 10px 30px rgba(14,49,76,.08);transition:transform .15s}
+.tool a:hover{transform:translateY(-2px)}
+.tool b{display:block;font-size:17px}.tool span{font-size:14.5px;color:var(--muted)}
+.tool .pict{margin:0;flex:none}
+/* calculateur */
+.calc{background:var(--card);border:1px solid var(--border);border-radius:22px;padding:22px;box-shadow:0 14px 40px rgba(14,49,76,.1);margin:6px 0 30px}
+.tabs{display:flex;gap:6px;background:var(--ivory);border-radius:999px;padding:5px;margin-bottom:18px}
+.tabs button{flex:1;font:inherit;font-size:14.5px;font-weight:700;border:0;border-radius:999px;padding:10px 12px;background:transparent;color:var(--muted);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--petrol);color:#fff}
+.fields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:end}
+@media (max-width:640px){.fields{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fields label{display:flex;flex-direction:column;gap:5px;font-size:13.5px;font-weight:700;color:var(--ink);min-width:0}
+.fields label small{font-weight:500;color:var(--muted)}
+.fields label.wide{grid-column:span 2}
+
+.fields input,.fields select{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--border);background:#fff;color:var(--ink);min-width:0;width:100%;font-variant-numeric:tabular-nums}
+.fields input:focus-visible,.fields select:focus-visible{outline:3px solid var(--orange);outline-offset:1px}
+.calc .f-abonnes,.calc.m-abonnes .f-vues{display:none}
+.calc.m-abonnes .f-abonnes{display:flex}
+#rev:not([data-plat=tiktok]) .t-only,#rev[data-plat=instagram] label.wide:nth-child(2){display:none}
+.fields label.check{flex-direction:row;align-items:center;gap:10px;font-size:15px;cursor:pointer;padding:12px 0}
+.fields label.check input{width:20px;height:20px;flex:none;accent-color:var(--orange)}
+#rev .tabs button{padding:10px 6px}
+ul.src{font-size:14px;padding-left:20px}ul.src li{margin-bottom:6px}
+.res .lab2{color:#ffb568}
+.res{margin-top:20px;border-radius:18px;background:var(--petrol);color:#fff;padding:22px}
+.res .row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.res .big{font-size:clamp(40px,9vw,56px);font-weight:900;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.res .lab{font-size:15px;font-weight:800;padding:5px 12px;border-radius:999px;background:var(--orange);color:#fff}
+.res .lab:empty{display:none}
+.res .lab[data-band="0"]{background:#c2412d}.res .lab[data-band="1"]{background:#b7791f}.res .lab[data-band="2"]{background:#2f855a}.res .lab[data-band="3"]{background:#2b6cb0}.res .lab[data-band="4"]{background:var(--orange)}
+.res .txt{margin-top:12px;color:rgba(255,255,255,.88);font-size:15.5px}
+.res .sec{margin-top:6px;color:#ffb568;font-size:14.5px;font-weight:700}
+.res .sec:empty{display:none}
+.gauge{position:relative;margin:24px 8px 34px;height:12px;border-radius:999px}
+.gauge .you{position:absolute;top:50%;width:22px;height:22px;margin-left:-11px;margin-top:-11px;border-radius:50%;background:#fff;border:4px solid var(--petrol);box-shadow:0 0 0 2px #fff;transition:left .25s}
+.gauge .tick{position:absolute;top:20px;transform:translateX(-50%);font-size:11.5px;color:rgba(255,255,255,.72);white-space:nowrap;font-variant-numeric:tabular-nums}
+.answer{font-size:17px;background:var(--orange-soft);border-radius:16px;padding:16px 18px;margin:0 0 22px}
+.tbl{overflow-x:auto;margin:14px 0 18px}
+.tbl table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+.tbl th,.tbl td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border)}
+.tbl th{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.tbl .n{text-align:right;white-space:nowrap}
+.tbl td.n{font-weight:700}
+.formula{font-size:16px;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 16px;margin:10px 0 16px;font-weight:700}
+.cta-box{background:var(--petrol);color:#fff;border-radius:22px;padding:30px 22px;margin:38px 0 0;text-align:center}
+.page .cta-box h2{margin:0 0 8px;color:#fff}
+.page .cta-box p{color:rgba(255,255,255,.8);margin-bottom:0}
+.cta-box .wl{margin-top:18px}
+#relecture textarea{width:100%;font:inherit;font-size:16px;padding:14px;border-radius:14px;border:1.5px solid var(--border);margin:10px 0 14px}
+#relecture button.cta{border:0;cursor:pointer;font-family:inherit}
+.rl-msg{font-weight:700;margin-top:16px}
+.crumbs{font-size:13.5px;color:var(--muted);margin-bottom:14px}
+.crumbs a{color:var(--muted)}
+.post h2{font-size:24px;margin-top:40px}
+.post h3{font-size:18.5px;font-weight:800;margin:24px 0 8px}
+.post p,.post li{font-size:17px;line-height:1.65}
+.post ol{padding-left:22px}
+.post blockquote{border-left:4px solid var(--orange);background:var(--card);padding:14px 18px;border-radius:0 14px 14px 0;margin:18px 0;font-size:17px}
+.post figure{margin:22px 0}.post figcaption{font-size:13.5px;color:var(--muted);margin-top:6px}
+.post .author{margin-top:44px}
+.author a{display:inline-block;margin-top:6px;font-weight:700}
+.essentiel{background:var(--card);border:1px solid var(--border);border-left:5px solid var(--orange);border-radius:14px;padding:16px 20px;margin:0 0 26px}
+.essentiel b.t{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--orange-text);margin-bottom:6px}
+.essentiel ul{margin:0;padding-left:20px}.essentiel li{margin-bottom:6px;font-size:16px}
+.avis{background:var(--petrol);color:#fff;border-radius:18px;padding:20px 22px;margin:30px 0}
+.avis h2{color:#fff;margin-top:0}.post .avis p{color:rgba(255,255,255,.9)}
+.methode{font-size:14.5px;color:var(--muted);border-top:1px solid var(--border);margin-top:34px;padding-top:16px}
+.post .methode p{font-size:14.5px}
+figure.chart{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px;overflow-x:auto}
+figure.chart svg{width:100%;height:auto;min-width:420px}
+figure.chart .ct{font-weight:800;font-size:15.5px;color:var(--ink);margin:0 0 10px}
+.related{margin-top:34px}.related ul{padding-left:20px}.related li{margin-bottom:8px}
+.grappe{margin-top:30px}
+ul.guides{list-style:none;padding:0;display:grid;gap:12px}
+ul.guides li{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin:0}
+ul.guides li a{font-weight:800;font-size:17px;text-decoration:none;color:var(--ink)}
+ul.guides li a:hover{color:var(--orange-text)}
+ul.guides small{display:block;color:var(--muted);font-size:14.5px;margin-top:4px}
+.pill{display:inline-block;font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;background:var(--orange-soft);color:var(--orange-text);padding:3px 8px;border-radius:999px;margin-left:8px;vertical-align:middle}
+</style>
+
+</head>
+<body>
+<header class="top"><div class="in"><a class="logo" href="/"><img src="/assets/chouette-512.png" alt="" width="34" height="34">Prooven</a><nav class="nav" aria-label="Main navigation"><a href="/">Home</a><a href="/guides/" aria-current="page">Guides</a><a href="/engagement-rate-calculator/">Engagement</a><a href="/tiktok-money-calculator/">Earnings</a><a href="/about/">About</a><a href="/methodology/">Methodology</a><a href="https://prooven.fr/" hreflang="fr" lang="fr">Français</a></nav></div></header>
+<main>
+<div style="background:#fff1e2;border:1px solid #fe8204;border-radius:12px;padding:10px 14px;margin:12px auto;max-width:760px;font-size:14px"><b>Aperçu privé</b> : cet article n'est pas encore en ligne. Il sortira après validation.</div><article class="page post"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/guides/">Guides</a> › <span>TikTok video size and aspect ratio: 9:16 at 1080 x 1920 (2026 specs and safe zone)</span></nav><h1>TikTok video size and aspect ratio: 9:16 at 1080 x 1920 (2026 specs and safe zone)</h1><p class="meta">By <a href="/about/">Antonin Girardeau</a>, founder of Prooven · Published November 30, 2026 · 8 min read</p><p class="answer">The TikTok aspect ratio to use in 2026 is 9:16 vertical, at 1080 x 1920 pixels. TikTok also accepts 16:9 and 1:1, but 9:16 is the only ratio it labels "recommended" on its ad specs page (updated June 2026). There is no official safe zone in pixels: TikTok only publishes template files. Measured on that template, keep your text 240 px from the top, 660 px from the bottom and 120 px from each side.</p>
+
+<div class="essentiel"><b class="t">In short</b><ul>
+<li>9:16 at 1080 x 1920 px, MP4 with H.264, between 23 and 60 frames per second. That combination clears every TikTok limit.</li>
+<li>With the margins measured on TikTok's own template, only about 40% of the screen is free of interface.</li>
+<li>Among viral English-language videos where I logged the hook, 91% put text on screen in the first second. The midpoint hook is 6 words long.</li>
+<li>54% of the viral videos I analyzed are filmed talking to camera. They also get the most shares per view.</li>
+</ul></div>
+
+<h2>Official TikTok video size and specs for 2026</h2>
+<p>The safe setting fits on one line: 9:16, 1080 x 1920 px, MP4. TikTok's "Auction In-Feed Ads" help page, updated June 2026, calls vertical "recommended" and sets the floor at 540 x 960 px. TikTok's developer docs, updated November 26, 2026, add the hard limits: at least 360 px and at most 4,096 px on each side, 23 to 60 fps, and a 4 GB file cap.</p>
+<div class="tbl"><table>
+<thead><tr><th>Setting</th><th>What to use</th><th>Official limit</th></tr></thead>
+<tbody>
+<tr><td>Aspect ratio</td><td>9:16 (vertical)</td><td>16:9 and 1:1 also accepted</td></tr>
+<tr><td>Resolution</td><td>1080 x 1920 px</td><td>540 x 960 px minimum (ads), 4,096 px maximum per side</td></tr>
+<tr><td>File</td><td>MP4, H.264</td><td>MOV, WebM, H.265, VP8 and VP9 also accepted</td></tr>
+<tr><td>Frame rate</td><td>30 fps</td><td>23 to 60 fps</td></tr>
+<tr><td>File size</td><td>Under 500 MB</td><td>4 GB (third-party upload), 500 MB (ads)</td></tr>
+<tr><td>Length</td><td>Over 1 minute if you want Creator Rewards payouts</td><td>3 minutes for everyone, 10 minutes for some accounts (third-party upload)</td></tr>
+</tbody></table></div>
+<p class="note">Units: pixels, megabytes, gigabytes. Sources: TikTok Ads, Auction In-Feed Ads (June 2026); TikTok for Developers, Media Transfer Guide (November 26, 2026); TikTok Creator Academy, Creator Rewards Program (September 2026).</p>
+<p>1080p is also the resolution TikTok recommends for the Creator Rewards Program. Length is its own question, and I covered it with data in <a href="/guides/how-long-should-a-tiktok-be/">how long a TikTok should be</a>.</p>
+
+<h2>Can you post horizontal or square videos?</h2>
+<p>Yes. TikTok accepts 16:9 (960 x 540 px minimum) and 1:1 (640 x 640 px minimum), per the same help page. The upload works. The video just sits in a band across the middle of the phone, with empty space above and below.</p>
+<p>In the nearly 500 viral videos I broke down one by one, not a single format is described as horizontal or landscape. If you're repurposing a 16:9 YouTube video, crop it to 9:16 around the face or object that matters. TikTok publishes no reach numbers for horizontal videos, so I can't tell you how much they lose.</p>
+
+<h2>The TikTok safe zone: what TikTok actually publishes</h2>
+<p>TikTok gives no pixel margins. Its help page offers downloadable files and says the zone depends on the ratio, the caption length and any add-ons. The reservation ads page (July 2025) names what covers the frame: your username, the caption and the sound name, all in white. Past 4 lines, the caption gets cut by a "See more".</p>
+<p>The guides that do give numbers disagree. Here are the two recent ones I found, converted to 1080 x 1920.</p>
+<div class="tbl"><table>
+<thead><tr><th>Source</th><th>Top</th><th>Bottom</th><th>Sides</th><th>Where the number comes from</th></tr></thead>
+<tbody>
+<tr><td>TikTok (help center, June 2026)</td><td>not published</td><td>not published</td><td>not published</td><td>Template files only</td></tr>
+<tr><td>ManyPixels (November 11, 2026)</td><td>240 px</td><td>660 px</td><td>120 px each side</td><td>Measured on TikTok's template (720 x 1280, scaled by 1.5)</td></tr>
+<tr><td>ManyPixels, 4-line caption with anchor</td><td>240 px</td><td>1,014 px</td><td>120 px</td><td>Same template, anchor version</td></tr>
+<tr><td>quso.ai (June 27, 2026)</td><td>not given</td><td>270 px</td><td>100 px on the right</td><td>Taken from a third-party site, not checked</td></tr>
+</tbody></table></div>
+<p class="note">Unit: pixels on a 1080 x 1920 frame. Sources: TikTok Ads, Auction In-Feed Ads (June 2026); ManyPixels, TikTok ad sizes and specs (November 11, 2026); quso.ai, TikTok dimensions (June 27, 2026).</p>
+<p>The bottom margin ranges from 270 to 660 px. I go with ManyPixels because it's the only figure measured on TikTok's own file. That file is an ad template, where the interface takes a bit more room. For a regular post, it's a cautious margin, which is what you want.</p>
+
+<h2>How much room your text really has</h2>
+<p>With those margins, you get an 840 x 1020 px box in the middle. Take out the button column on the right (180 px wide, per ManyPixels) and you're left with roughly 40% of the screen.</p>
+<p class="box">91% of the 183 viral English-language videos where I logged the hook put text on screen in the first second. And it's short: 6 words for the midpoint video, 10 words or fewer for three videos out of four.</p>
+<p>Six words fit on two lines inside the free box. Put them in the top third of that box, just below the 240 px line. That's where the eye lands first, and nothing covers it. If you need wording ideas, I sorted <a href="/guides/tiktok-hooks/">TikTok hooks from viral videos</a> by the mechanism they use.</p>
+<blockquote><p>"If someone pops in your head when I say the thing that I'm about to say, I think that that's a sign that you should send this to them."</p><p>taryn arnold scott, 23.9 million views. Talking to camera, with the first words on screen: "If someone pops in your". <a href="https://www.instagram.com/reel/DMVbcidRKB3/">Watch the video</a></p></blockquote>
+
+<h2>How viral videos are framed</h2>
+<p>Over half of the viral videos I analyzed (54%) are shot talking to camera. I sorted nearly 500 of them by their main framing, using the description of each format.</p>
+<figure class="chart"><figcaption class="ct">Main framing of viral short videos</figcaption><svg viewBox="0 0 640 362" role="img" aria-label="Main framing of viral short videos : Talking to camera 54%, Screen, reaction 12%, Filmed demo 8%, Skit or POV 8%, Text, no face 5%, Interview 4%, Voiceover 4%, Other 4%" xmlns="http://www.w3.org/2000/svg" font-family="DM Sans, system-ui, sans-serif"><text x="180" y="25.0" text-anchor="end" font-size="14" fill="#142430">Talking to camera</text><rect x="190" y="5" width="380.0" height="30" rx="6" fill="#fe8204"/><text x="578.0" y="25.0" font-size="14" font-weight="700" fill="#142430">54%</text><text x="180" y="69.0" text-anchor="end" font-size="14" fill="#142430">Screen, reaction</text><rect x="190" y="49" width="84.4" height="30" rx="6" fill="#0e314c"/><text x="282.4" y="69.0" font-size="14" font-weight="700" fill="#142430">12%</text><text x="180" y="113.0" text-anchor="end" font-size="14" fill="#142430">Filmed demo</text><rect x="190" y="93" width="56.3" height="30" rx="6" fill="#0e314c"/><text x="254.3" y="113.0" font-size="14" font-weight="700" fill="#142430">8%</text><text x="180" y="157.0" text-anchor="end" font-size="14" fill="#142430">Skit or POV</text><rect x="190" y="137" width="56.3" height="30" rx="6" fill="#0e314c"/><text x="254.3" y="157.0" font-size="14" font-weight="700" fill="#142430">8%</text><text x="180" y="201.0" text-anchor="end" font-size="14" fill="#142430">Text, no face</text><rect x="190" y="181" width="35.2" height="30" rx="6" fill="#0e314c"/><text x="233.2" y="201.0" font-size="14" font-weight="700" fill="#142430">5%</text><text x="180" y="245.0" text-anchor="end" font-size="14" fill="#142430">Interview</text><rect x="190" y="225" width="28.1" height="30" rx="6" fill="#0e314c"/><text x="226.1" y="245.0" font-size="14" font-weight="700" fill="#142430">4%</text><text x="180" y="289.0" text-anchor="end" font-size="14" fill="#142430">Voiceover</text><rect x="190" y="269" width="28.1" height="30" rx="6" fill="#0e314c"/><text x="226.1" y="289.0" font-size="14" font-weight="700" fill="#142430">4%</text><text x="180" y="333.0" text-anchor="end" font-size="14" fill="#142430">Other</text><rect x="190" y="313" width="28.1" height="30" rx="6" fill="#0e314c"/><text x="226.1" y="333.0" font-size="14" font-weight="700" fill="#142430">4%</text></svg><figcaption>Source: nearly 500 viral videos analyzed one by one by Prooven (2023 to July 2026, mostly 9:16 Reels)</figcaption></figure>
+<p>Among English-language creators the share climbs to 58%, across 337 videos. Self-improvement is the most face-heavy niche: 78% of its 152 viral videos. Lifestyle drops to 33%, and tech to 15%, where screen recordings take over.</p>
+<p>So if you film yourself, your face lands in the middle of the 40% safe box, and your on-screen hook sits right above it. That stack (text on top, face in the center, UI at the bottom) is the layout most viral videos share.</p>
+
+<h2>Which framing gets shared</h2>
+<p>Talking-to-camera videos get shared the most: 15.3 shares per 1,000 views for the midpoint video, three times more than text-only videos with no face.</p>
+<figure class="chart"><figcaption class="ct">Shares per 1,000 views by framing</figcaption><svg viewBox="0 0 640 318" role="img" aria-label="Shares per 1,000 views by framing : Talking to camera 15.3, Screen, reaction 11.8, Skit or POV 8.4, Filmed demo 6.7, Voiceover 5.2, Interview 5.1, Text, no face 4.9" xmlns="http://www.w3.org/2000/svg" font-family="DM Sans, system-ui, sans-serif"><text x="180" y="25.0" text-anchor="end" font-size="14" fill="#142430">Talking to camera</text><rect x="190" y="5" width="380.0" height="30" rx="6" fill="#fe8204"/><text x="578.0" y="25.0" font-size="14" font-weight="700" fill="#142430">15.3</text><text x="180" y="69.0" text-anchor="end" font-size="14" fill="#142430">Screen, reaction</text><rect x="190" y="49" width="293.1" height="30" rx="6" fill="#0e314c"/><text x="491.1" y="69.0" font-size="14" font-weight="700" fill="#142430">11.8</text><text x="180" y="113.0" text-anchor="end" font-size="14" fill="#142430">Skit or POV</text><rect x="190" y="93" width="208.6" height="30" rx="6" fill="#0e314c"/><text x="406.6" y="113.0" font-size="14" font-weight="700" fill="#142430">8.4</text><text x="180" y="157.0" text-anchor="end" font-size="14" fill="#142430">Filmed demo</text><rect x="190" y="137" width="166.4" height="30" rx="6" fill="#0e314c"/><text x="364.4" y="157.0" font-size="14" font-weight="700" fill="#142430">6.7</text><text x="180" y="201.0" text-anchor="end" font-size="14" fill="#142430">Voiceover</text><rect x="190" y="181" width="129.2" height="30" rx="6" fill="#0e314c"/><text x="327.2" y="201.0" font-size="14" font-weight="700" fill="#142430">5.2</text><text x="180" y="245.0" text-anchor="end" font-size="14" fill="#142430">Interview</text><rect x="190" y="225" width="126.7" height="30" rx="6" fill="#0e314c"/><text x="324.7" y="245.0" font-size="14" font-weight="700" fill="#142430">5.1</text><text x="180" y="289.0" text-anchor="end" font-size="14" fill="#142430">Text, no face</text><rect x="190" y="269" width="121.7" height="30" rx="6" fill="#0e314c"/><text x="319.7" y="289.0" font-size="14" font-weight="700" fill="#142430">4.9</text></svg><figcaption>Source: viral videos analyzed by Prooven (2023 to July 2026), midpoint video of each group</figcaption></figure>
+<p>Skits pull more views (2.5 million for the midpoint video, out of 40) but get shared almost half as often as talking to camera (1.25 million views, out of 268). People watch a skit. They forward advice that was said to their face. Text-only videos are the shortest (13 seconds) and the least viewed (620,000 views, out of 27).</p>
+<p>Shares carry a lot of weight in distribution, as I explain in <a href="/guides/how-the-tiktok-algorithm-works/">how the TikTok algorithm works</a>. To check your own share rate, run your numbers through the <a href="/engagement-rate-calculator/">engagement rate calculator</a>.</p>
+
+<h2>Export settings that keep quality</h2>
+<p>Export at 1080 x 1920, H.264, 30 fps. That combination stays inside every TikTok limit (23 to 60 fps, with H.264 listed as "recommended" in the developer docs).</p>
+<p>You can shoot in 4K. Vertical 4K (2160 x 3840) fits under the 4,096 px limit, but it carries four times the pixels of 1080p for a resolution TikTok doesn't recommend. Keep it for editing, where it lets you crop and punch in, then export at 1080p. If you run ads, TikTok asks for a bitrate of at least 516 kbps for auction ads (June 2026) or 2,500 kbps for reserved formats (July 2025).</p>
+
+<section class="avis"><h2>My take</h2><p>Everyone knows the dimensions: 9:16, 1080 x 1920, done. What costs you views is text hidden under the caption or the buttons. My rule: I treat the bottom 660 px as dead space and put the hook just below the top 240 px, in 6 words or fewer. That's what the viral videos do. If you're unsure about framing, film yourself talking to camera: it's the most shared format in everything I analyzed. The limit: most of these videos are Instagram Reels. The 9:16 frame and the overlay are close to TikTok's, but not identical down to the pixel.</p></section>
+
+<h2>Frequently asked questions</h2>
+<h3>What resolution should a TikTok be?</h3>
+<p>1080 x 1920 pixels, in 9:16. That's what TikTok recommends for Creator Rewards. The floor is 540 x 960 px for ads, and 360 px per side for videos posted through a third-party app.</p>
+<h3>What's the max file size for a TikTok video?</h3>
+<p>4 GB through a third-party app, 500 MB for ads. TikTok doesn't publish a cap for uploads straight from the app. The 287.6 MB (iOS) and 72 MB (Android) figures you'll see on blogs go back to 2024, and no official page confirms them.</p>
+<h3>Can I use the same file for TikTok and Instagram Reels?</h3>
+<p>Yes. Both use 9:16 at 1080 x 1920. Keep everything that matters inside the center box and the same file works on both. Then pick your slot: I looked at the <a href="/guides/best-time-to-post-on-tiktok/">best time to post on TikTok</a> with data.</p>
+
+<ul class="src">
+<li><a href="https://ads.tiktok.com/help/article/video-ads-specifications?lang=en">TikTok Ads, Auction In-Feed Ads video specifications (June 2026)</a></li>
+<li><a href="https://ads.tiktok.com/help/article/tiktok-reservation-in-feed-ads-reach-frequency?lang=en">TikTok Ads, Reservation in-feed ad specifications (July 2025)</a></li>
+<li><a href="https://developers.tiktok.com/doc/content-posting-api-media-transfer-guide">TikTok for Developers, Media Transfer Guide (November 26, 2026)</a></li>
+<li><a href="https://www.tiktok.com/creator-academy/en/article/creator-rewards-program">TikTok Creator Academy, Creator Rewards Program (September 2026)</a></li>
+<li><a href="https://www.manypixels.co/blog/social-media-design/tiktok-ad-specs">ManyPixels, TikTok ad sizes and specs for 2026 with measured safe zones (November 11, 2026)</a></li>
+<li><a href="https://quso.ai/blog/tiktok-dimensions">quso.ai, TikTok dimensions 2026 (June 27, 2026)</a></li>
+</ul>
+
+<div class="methode"><p><b>How this article was made.</b> The framing and hook numbers come from nearly 500 viral videos published between 2023 and July 2026 and analyzed one by one by Prooven, mostly 9:16 Instagram Reels; framing was classified from each format's description, and on-screen hooks were logged for 287 videos. Specs and limits come from TikTok's official pages (ads help center, developer docs, Creator Academy), checked on November 30, 2026. Written with AI assistance, numbers checked and article reviewed by Antonin Girardeau.</p></div>
+<aside class="author"><img src="/assets/antonin-girardeau.jpg" alt="Antonin Girardeau" width="120" height="120" loading="lazy"><div><b>Antonin Girardeau</b><span>Founder of Prooven. I break down viral videos one by one to understand what drives views, and I share here what the data shows.</span><a href="/about/">About me</a></div></aside><section class="related"><h2>Read next</h2><ul><li><a href="/guides/how-long-should-a-tiktok-be/">How long should a TikTok be? 19 to 60 seconds, depending on format</a></li><li><a href="/guides/best-time-to-post-on-tiktok/">Best time to post on TikTok in 2026: the big studies disagree, and your video&#x27;s structure matters 2x more than the day</a></li><li><a href="/guides/tiktok-hooks/">TikTok hooks: what makes a hook work, from 500 viral videos (drop-in scenes get 2 million views)</a></li><li><a href="/guides/how-the-tiktok-algorithm-works/">How the TikTok algorithm works in 2026 (signals ranked)</a></li></ul></section><section class="cta-box dark"><h2>Find the formats that work for you</h2><p>Prooven analyses your account, gives you a score out of 100 and shows you one viral format a day, adapted to your niche. Coming soon to iPhone.</p><form class="wl" data-source="article-format-video-tiktok" novalidate>
+<div class="wl-row"><label class="vh" for="m-article-format-video-tiktok">Your email</label><input id="m-article-format-video-tiktok" type="email" name="email" autocomplete="email" inputmode="email" required placeholder="Your email"><label class="vh" for="i-article-format-video-tiktok">Your Instagram @ (optional)</label><input id="i-article-format-video-tiktok" type="text" name="instagram" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="60" placeholder="Your Instagram @ (optional)"></div>
+<div class="trap" aria-hidden="true"><label>Site web<input type="text" name="site_web" tabindex="-1" autocomplete="off"></label></div>
+<label class="ok"><input type="checkbox" name="consentement" required><span>I agree to get an email when Prooven launches. Unsubscribe in one click. <a href="/privacy/">Privacy</a></span></label>
+<button type="submit">Notify me</button>
+<p class="wl-msg" role="status" aria-live="polite"></p>
+</form></section></article>
+</main>
+<footer><div class="in"><div class="fb">Prooven</div><div class="links"><a href="/legal-notice/">Legal notice</a> · <a href="/privacy/">Privacy</a> · <a href="/methodology/">Methodology</a> · <a href="/about/">About</a></div><div>Published by AUDAX, EURL (French single-member limited liability company) · 60 rue François Ier, 75008 Paris, France · SIREN 101 471 605</div><div>Contact : <a href="mailto:antonin@prooven.fr">antonin@prooven.fr</a> · © 2026 Prooven. Prooven is a trademark filed by AUDAX.</div></div></footer>
+<script src="/assets/site.js?v=109ac444" defer></script>
+</body>
+</html>
